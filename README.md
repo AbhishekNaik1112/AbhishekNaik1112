@@ -6,7 +6,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,2,30&height=220&section=header&text=Abhishek%20G%20Naik&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Engineer%20%E2%80%A2%20AI%20Systems%20%E2%80%A2%20Backend&descAlignY=58&descSize=18&animation=fadeIn" alt="header" />
 
 <a href="https://github.com/AbhishekNaik1112">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=7AA2F7&center=true&vCenter=true&width=720&lines=Hi+there%2C+I'm+Abhishek+%F0%9F%91%8B;Full-stack+engineer+across+TS%2C+Python+%26+Elixir;Building+AI+agents+and+the+backends+behind+them;Always+learning%2C+always+shipping" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=7AA2F7&center=true&vCenter=true&width=720&lines=Hi+there%2C+I'm+Abhishek+%F0%9F%91%8B;Full-stack+engineer+across+TS%2C+Python+%26+Elixir;Building+AI+agents%2C+MCP+tools+%26+hybrid+search;Always+learning%2C+always+shipping" alt="typing" />
 </a>
 
 <br/>
@@ -26,22 +26,33 @@
 ```ts
 const abhishek = {
   role: "Full-Stack Engineer — AI systems & backend",
-  languages: ["TypeScript", "Python", "Elixir"],
+  languages: ["TypeScript", "Python", "Elixir", "SQL", "C++"],
   currentlyBuilding: [
-    "Knowledge Atlas — REST + hybrid-search API over a Markdown knowledge graph",
-    "RankForge — multimodal semantic + keyword search for personal knowledge graphs",
+    "Knowledge Atlas — OKF Markdown second brain & hybrid-search API + hosted /mcp server"
   ],
   learning: ["Django", "System Design", "ML tooling"],
   loves: ["LLM evaluation", "real-time apps", "accessibility-first design", "shipping"],
+  portfolio: "https://abhisheknaik1112.github.io/Abhishek-Portfolio/",
+  status: "Open to new opportunities",
   reachMe: "abhisheknaik1112@gmail.com",
 };
 ```
 
-- 🔭 &nbsp; Currently building **[Knowledge Atlas](https://github.com/AbhishekNaik1112/knowledge-atlas)** — a FastAPI knowledge-catalog API with hybrid full-text + vector search, built test-first (116 tests).
-- ⚙️ &nbsp; And **[RankForge](https://github.com/AbhishekNaik1112/RankForge)** — a local-first desktop app for semantic + keyword search across text, Markdown, PDFs, slides, and images.
+- 🔭 &nbsp; Currently building **[Knowledge Atlas](https://github.com/AbhishekNaik1112/knowledge-atlas)** ([Live](https://knowledge-atlas-xani.onrender.com)) — a self-hostable OKF Markdown second brain & knowledge graph with hybrid FTS + pgvector/Gemini search, hosted `/mcp` server, GitHub webhook auto-sync, and private OAuth UI (**175 tests**).
+- ⚙️ &nbsp; And **[RankForge](https://github.com/AbhishekNaik1112/RankForge)** — a local-first desktop app for semantic + keyword search across PDFs, docs, slides, and images using 512-d CLIP embeddings and pgvector HNSW.
 - 🌱 &nbsp; Going deeper on **Django**, system design, and ML-adjacent tooling.
-- 💡 &nbsp; I like turning ideas into shipped products — AI agents, voice-driven coding, real-time chat, accessibility tooling.
-- 📫 &nbsp; Reach me at **abhisheknaik1112@gmail.com**.
+- 💡 &nbsp; **180+ public repositories** — turning ideas into shipped products across AI agents, voice-driven coding, real-time apps, and accessibility tooling.
+- 🌐 &nbsp; Portfolio: **[abhisheknaik1112.github.io/Abhishek-Portfolio](https://abhisheknaik1112.github.io/Abhishek-Portfolio/)** &nbsp;·&nbsp; 📫 &nbsp; **abhisheknaik1112@gmail.com**
+
+---
+
+## 💼 &nbsp;Experience
+
+**Full-Stack Engineer Intern** &nbsp;·&nbsp; *Apr 2025 – Oct 2026*
+
+- Built multi-tenant **Elixir / Phoenix** platform services
+- Built **Python / FastAPI** AI systems
+- Built **React / TypeScript & Next.js** operator dashboards
 
 ---
 
@@ -55,11 +66,13 @@ const abhishek = {
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Elixir](https://img.shields.io/badge/Elixir-4B275F?style=for-the-badge&logo=elixir&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=postgresql&logoColor=white)
 
 #### Frontend
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -76,6 +89,7 @@ const abhishek = {
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![pgvector](https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
@@ -90,10 +104,13 @@ const abhishek = {
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-#### Testing & ML
+#### Testing & AI/ML
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![Jasmine](https://img.shields.io/badge/Jasmine-8A4182?style=for-the-badge&logo=jasmine&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Gemini AI](https://img.shields.io/badge/Gemini_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
 
 </div>
@@ -106,37 +123,12 @@ const abhishek = {
 
 | 🛠️ Project | 📝 Description | 🧰 Stack |
 | :--- | :--- | :--- |
-| 🗺️ **[Knowledge Atlas](https://github.com/AbhishekNaik1112/knowledge-atlas)** | **REST + web catalog** over a Markdown knowledge graph. Hybrid search fuses Postgres full-text with pgvector semantics via reciprocal-rank fusion. Built test-first — **116 tests**. | `FastAPI` `pgvector` `htmx` |
-| 🔍 **[RankForge](https://github.com/AbhishekNaik1112/RankForge)** | Local-first desktop app for **multimodal semantic + keyword search** over personal knowledge graphs — text, Markdown, PDFs, slides, images. | `Electron` `React` `FastAPI` |
-| 🏥 **[Medisure](https://github.com/AbhishekNaik1112/Medisure)** | Full-stack **insurance claims platform** with JWT auth — patients submit, insurers process, audit-ready. | `React` `NestJS` `MongoDB` |
-| 🎙️ **[VozEngine](https://github.com/AbhishekNaik1112/VozEngine)** | **Voice-command coding** tool focused on accessibility for users with physical disabilities. | `TypeScript` |
-| 📚 **[GradeFlow](https://github.com/AbhishekNaik1112/GradeFlow)** | Centralized **study tracker** for assignments, deadlines, and grades. MIT licensed. | `TypeScript` |
-| 🛡️ **[VIGIL](https://github.com/AbhishekNaik1112/VIGIL)** | **Discord moderation bot** detecting phishing links to keep servers safe. | `JavaScript` `Discord.js` |
-
-</div>
-
----
-
-## 📊 &nbsp;GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=AbhishekNaik1112&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&icon_color=bb9af7" />
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=AbhishekNaik1112&theme=tokyonight&hide_border=true&background=1a1b26&stroke=7aa2f7&ring=bb9af7&fire=e0af68&currStreakLabel=7aa2f7" />
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbhishekNaik1112&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&langs_count=10" />
-
-</div>
-
----
-
-## 📈 &nbsp;Activity Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AbhishekNaik1112&theme=tokyo-night&hide_border=true&bg_color=1a1b26&color=7aa2f7&line=bb9af7&point=e0af68&area=true" alt="activity graph" />
+| 🗺️ **[Knowledge Atlas](https://github.com/AbhishekNaik1112/knowledge-atlas)** ([Live](https://knowledge-atlas-xani.onrender.com)) | Self-hostable **OKF Markdown second brain & knowledge graph**. Hybrid FTS + pgvector/Gemini search (RRF), hosted `/mcp` server, GitHub webhook sync, private OAuth UI. Built test-first — **175 tests**. | `FastAPI` `PostgreSQL` `pgvector` `htmx` |
+| 🔍 **[RankForge](https://github.com/AbhishekNaik1112/RankForge)** | Local-first desktop engine for **multimodal semantic + keyword search** across PDFs, docs, slides, and images using 512-d CLIP embeddings and pgvector HNSW. | `Electron` `React` `FastAPI` `pgvector` |
+| 🛡️ **[FraudLens](https://github.com/AbhishekNaik1112/FraudLens)** ([Live](https://fraudlens.vercel.app)) | Real-time **fraud-detection analytics dashboard** with 30-day trends, RBAC, and a Gemini-AI analyst assistant. | `Next.js` `Zustand` `MongoDB` `Gemini AI` |
+| 🏥 **[Medisure](https://github.com/AbhishekNaik1112/Medisure)** ([Live](https://claims-management-system-client.vercel.app)) | Full-stack **insurance claims platform** with JWT auth and role-based access for patients and insurers. | `React` `NestJS` `MongoDB` `JWT` |
+| 🎙️ **[VozEngine](https://github.com/AbhishekNaik1112/VozEngine)** | **Voice-to-code tool** transforming spoken ideas into working code for accessibility-first programming. | `TypeScript` `React` `Web Speech API` |
+| 📚 **[GradeFlow](https://github.com/AbhishekNaik1112/GradeFlow)** | AI-powered **study tracker** with Xenova Transformers and smart deadline notifications. AI Hackathon finalist. | `Next.js` `Node.js` `MongoDB` |
 
 </div>
 
@@ -146,6 +138,9 @@ const abhishek = {
 
 <div align="center">
 
+<a href="https://abhisheknaik1112.github.io/Abhishek-Portfolio/">
+  <img src="https://img.shields.io/badge/Portfolio-16A34A?style=for-the-badge&logo=githubpages&logoColor=white" alt="portfolio" />
+</a>
 <a href="mailto:abhisheknaik1112@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email" />
 </a>
