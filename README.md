@@ -28,6 +28,7 @@ const abhishek = {
   role: "Full-Stack Engineer — AI systems & backend",
   languages: ["TypeScript", "Python", "Elixir", "SQL", "C++"],
   currentlyBuilding: [
+    "FreshGraph — deterministic-first freshness & contradiction auditor (CLI, SARIF, stdio MCP) for RAG/agent KBs",
     "Knowledge Atlas — OKF Markdown second brain & hybrid-search API + hosted /mcp server"
   ],
   learning: ["Django", "System Design", "ML tooling"],
@@ -38,7 +39,8 @@ const abhishek = {
 };
 ```
 
-- 🔭 &nbsp; Currently building **[Knowledge Atlas](https://github.com/AbhishekNaik1112/knowledge-atlas)** ([Live](https://knowledge-atlas-xani.onrender.com)) — a self-hostable OKF Markdown second brain & knowledge graph with hybrid FTS + pgvector/Gemini search, hosted `/mcp` server, GitHub webhook auto-sync, and private OAuth UI (**175 tests**).
+- 🧭 &nbsp; Currently building **[FreshGraph](https://github.com/AbhishekNaik1112/freshgraph)** — a CPU-light, deterministic-first CLI, SARIF v2.1.0 CI gate, and stdio MCP server auditing AI agent & RAG knowledge bases for usage-weighted staleness and contradictions (**97 tests**).
+- 🔭 &nbsp; Companion to **[Knowledge Atlas](https://github.com/AbhishekNaik1112/knowledge-atlas)** ([Live](https://knowledge-atlas-xani.onrender.com)) — a self-hostable OKF Markdown second brain & knowledge graph with hybrid FTS + pgvector/Gemini search, hosted `/mcp` server, GitHub webhook auto-sync, and private OAuth UI (**180 tests**).
 - ⚙️ &nbsp; And **[RankForge](https://github.com/AbhishekNaik1112/RankForge)** — a local-first desktop app for semantic + keyword search across PDFs, docs, slides, and images using 512-d CLIP embeddings and pgvector HNSW.
 - 🌱 &nbsp; Going deeper on **Django**, system design, and ML-adjacent tooling.
 - 💡 &nbsp; **180+ public repositories** — turning ideas into shipped products across AI agents, voice-driven coding, real-time apps, and accessibility tooling.
@@ -111,6 +113,7 @@ const abhishek = {
 ![Jasmine](https://img.shields.io/badge/Jasmine-8A4182?style=for-the-badge&logo=jasmine&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![Gemini AI](https://img.shields.io/badge/Gemini_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-8B5CF6?style=for-the-badge&logoColor=white)
 ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
 
 </div>
@@ -123,7 +126,8 @@ const abhishek = {
 
 | 🛠️ Project | 📝 Description | 🧰 Stack |
 | :--- | :--- | :--- |
-| 🗺️ **[Knowledge Atlas](https://github.com/AbhishekNaik1112/knowledge-atlas)** ([Live](https://knowledge-atlas-xani.onrender.com)) | Self-hostable **OKF Markdown second brain & knowledge graph**. Hybrid FTS + pgvector/Gemini search (RRF), hosted `/mcp` server, GitHub webhook sync, private OAuth UI. Built test-first — **175 tests**. | `FastAPI` `PostgreSQL` `pgvector` `htmx` |
+| 🧭 **[FreshGraph](https://github.com/AbhishekNaik1112/freshgraph)** | CPU-light, deterministic-first **CLI, SARIF v2.1.0 CI gate & stdio MCP server** auditing AI agent / RAG knowledge bases for usage-weighted staleness and cross-doc contradictions — offline for $0 (**97 tests**). | `Python` `MCP` `SARIF` `bm25s` |
+| 🗺️ **[Knowledge Atlas](https://github.com/AbhishekNaik1112/knowledge-atlas)** ([Live](https://knowledge-atlas-xani.onrender.com)) | Self-hostable **OKF Markdown second brain & knowledge graph**. Hybrid FTS + pgvector/Gemini search (RRF), hosted `/mcp` server, GitHub webhook sync, private OAuth UI. Built test-first — **180 tests**. | `FastAPI` `PostgreSQL` `pgvector` `htmx` |
 | 🔍 **[RankForge](https://github.com/AbhishekNaik1112/RankForge)** | Local-first desktop engine for **multimodal semantic + keyword search** across PDFs, docs, slides, and images using 512-d CLIP embeddings and pgvector HNSW. | `Electron` `React` `FastAPI` `pgvector` |
 | 🛡️ **[FraudLens](https://github.com/AbhishekNaik1112/FraudLens)** ([Live](https://fraudlens.vercel.app)) | Real-time **fraud-detection analytics dashboard** with 30-day trends, RBAC, and a Gemini-AI analyst assistant. | `Next.js` `Zustand` `MongoDB` `Gemini AI` |
 | 🏥 **[Medisure](https://github.com/AbhishekNaik1112/Medisure)** ([Live](https://claims-management-system-client.vercel.app)) | Full-stack **insurance claims platform** with JWT auth and role-based access for patients and insurers. | `React` `NestJS` `MongoDB` `JWT` |
