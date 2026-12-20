@@ -28,8 +28,9 @@ const abhishek = {
   role: "Full-Stack Engineer — AI systems & backend",
   languages: ["TypeScript", "Python", "Elixir", "SQL", "C++"],
   currentlyBuilding: [
+    "Varam — wedding micro-site & multi-goal shagun registry on Cloudflare Workers + D1 (Dev MVP)",
     "FreshGraph — deterministic-first freshness & contradiction auditor (CLI, SARIF, stdio MCP) for RAG/agent KBs",
-    "Knowledge Atlas — OKF Markdown second brain & hybrid-search API + hosted /mcp server"
+    "Knowledge Atlas — OKF Markdown second brain & hybrid-search API + hosted /mcp server",
   ],
   learning: ["Django", "System Design", "ML tooling"],
   loves: ["LLM evaluation", "real-time apps", "accessibility-first design", "shipping"],
@@ -39,11 +40,12 @@ const abhishek = {
 };
 ```
 
-- 🧭 &nbsp; Currently building **[FreshGraph](https://github.com/AbhishekNaik1112/freshgraph)** — a CPU-light, deterministic-first CLI, SARIF v2.1.0 CI gate, and stdio MCP server auditing AI agent & RAG knowledge bases for usage-weighted staleness and contradictions (**97 tests**).
-- 🔭 &nbsp; Companion to **[Knowledge Atlas](https://github.com/AbhishekNaik1112/knowledge-atlas)** ([Live](https://knowledge-atlas-xani.onrender.com)) — a self-hostable OKF Markdown second brain & knowledge graph with hybrid FTS + pgvector/Gemini search, hosted `/mcp` server, GitHub webhook auto-sync, and private OAuth UI (**180 tests**).
-- ⚙️ &nbsp; And **[RankForge](https://github.com/AbhishekNaik1112/RankForge)** — a local-first desktop app for semantic + keyword search across PDFs, docs, slides, and images using 512-d CLIP embeddings and pgvector HNSW.
+- 🏗️ &nbsp; Currently shipping **[Varam](https://github.com/AbhishekNaik1112/VARAM)** ([Live](https://varam.abhisheknaik1112.workers.dev)) — an Indian wedding micro-site & multi-goal *shagun* blessing registry (**Dev MVP**, sandbox payment/KYC adapters) with Bank UTR receipts, Digital *Shagun* Ledger, Dual Demo / Live D1 mode (**62 tests**).
+- 🧭 &nbsp; **[FreshGraph](https://github.com/AbhishekNaik1112/freshgraph)** — a CPU-light, deterministic-first CLI, SARIF v2.1.0 CI gate, and stdio MCP server auditing AI agent & RAG knowledge bases for usage-weighted staleness and contradictions (**97 tests**).
+- 🔭 &nbsp; **[Knowledge Atlas](https://github.com/AbhishekNaik1112/knowledge-atlas)** ([Live](https://knowledge-atlas-xani.onrender.com)) — a self-hostable OKF Markdown second brain & knowledge graph with hybrid FTS + pgvector/Gemini search (asymmetric `taskType`, weighted FTS), hosted `/mcp` server, GitHub webhook auto-sync, and private OAuth UI (**180 tests**).
+- ⚙️ &nbsp; And **[RankForge](https://github.com/AbhishekNaik1112/RankForge)** — a local-first multimodal search desktop app (`v0.4.0`: CLIP 512-d embeddings, OCR, reranker, auto-updates) over pgvector HNSW.
 - 🌱 &nbsp; Going deeper on **Django**, system design, and ML-adjacent tooling.
-- 💡 &nbsp; **180+ public repositories** — turning ideas into shipped products across AI agents, voice-driven coding, real-time apps, and accessibility tooling.
+- 💡 &nbsp; **184 public repositories** — turning ideas into shipped products across AI agents, voice-driven coding, real-time apps, and accessibility tooling.
 - 🌐 &nbsp; Portfolio: **[abhisheknaik1112.github.io/Abhishek-Portfolio](https://abhisheknaik1112.github.io/Abhishek-Portfolio/)** &nbsp;·&nbsp; 📫 &nbsp; **abhisheknaik1112@gmail.com**
 
 ---
@@ -84,6 +86,7 @@ const abhishek = {
 ![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Hono](https://img.shields.io/badge/Hono-E36002?style=for-the-badge&logo=hono&logoColor=white)
 ![Phoenix](https://img.shields.io/badge/Phoenix-FD4F00?style=for-the-badge&logo=phoenixframework&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 
@@ -92,6 +95,7 @@ const abhishek = {
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![pgvector](https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
@@ -99,6 +103,7 @@ const abhishek = {
 
 #### DevOps & Tools
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
@@ -126,13 +131,13 @@ const abhishek = {
 
 | 🛠️ Project | 📝 Description | 🧰 Stack |
 | :--- | :--- | :--- |
-| 🧭 **[FreshGraph](https://github.com/AbhishekNaik1112/freshgraph)** | CPU-light, deterministic-first **CLI, SARIF v2.1.0 CI gate & stdio MCP server** auditing AI agent / RAG knowledge bases for usage-weighted staleness and cross-doc contradictions — offline for $0 (**97 tests**). | `Python` `MCP` `SARIF` `bm25s` |
-| 🗺️ **[Knowledge Atlas](https://github.com/AbhishekNaik1112/knowledge-atlas)** ([Live](https://knowledge-atlas-xani.onrender.com)) | Self-hostable **OKF Markdown second brain & knowledge graph**. Hybrid FTS + pgvector/Gemini search (RRF), hosted `/mcp` server, GitHub webhook sync, private OAuth UI. Built test-first — **180 tests**. | `FastAPI` `PostgreSQL` `pgvector` `htmx` |
-| 🔍 **[RankForge](https://github.com/AbhishekNaik1112/RankForge)** | Local-first desktop engine for **multimodal semantic + keyword search** across PDFs, docs, slides, and images using 512-d CLIP embeddings and pgvector HNSW. | `Electron` `React` `FastAPI` `pgvector` |
+| 🪔 **[Varam](https://github.com/AbhishekNaik1112/VARAM)** ([Live](https://varam.abhisheknaik1112.workers.dev)) | Indian wedding micro-site & multi-goal *shagun* blessing registry (**Dev MVP**, sandbox payment/KYC adapters) — Bank UTR receipts, Digital *Shagun* Ledger, Dual Demo / Live D1 mode (**62 tests**). | `React` `Hono` `CF Workers` `D1` |
+| 🧭 **[FreshGraph](https://github.com/AbhishekNaik1112/freshgraph)** | CPU-light, deterministic-first **CLI, SARIF v2.1.0 CI gate & stdio MCP server** auditing AI agent / RAG knowledge bases for usage-weighted staleness and cross-doc contradictions — offline for \$0 (**97 tests**). | `Python` `MCP` `SARIF` `bm25s` |
+| 🗺️ **[Knowledge Atlas](https://github.com/AbhishekNaik1112/knowledge-atlas)** ([Live](https://knowledge-atlas-xani.onrender.com)) | Self-hostable **OKF Markdown second brain & knowledge graph**. Hybrid FTS + pgvector/Gemini search (RRF, asymmetric `taskType`), hosted `/mcp` server, GitHub webhook sync, private OAuth UI (**180 tests**). | `FastAPI` `PostgreSQL` `pgvector` `htmx` |
+| 🔍 **[RankForge](https://github.com/AbhishekNaik1112/RankForge)** | Local-first desktop engine (`v0.4.0`) for **multimodal semantic + keyword search** across PDFs, docs, slides, and images — CLIP 512-d embeddings, OCR, reranker, auto-updates, pgvector HNSW. | `Electron` `React` `FastAPI` `pgvector` |
+| 🎙️ **[VozEngine](https://github.com/AbhishekNaik1112/VozEngine)** ([Live](https://voz-engine.vercel.app)) | **Voice-to-code tool** transforming spoken ideas into working code for accessibility-first programming. | `TypeScript` `React` `Web Speech API` |
 | 🛡️ **[FraudLens](https://github.com/AbhishekNaik1112/FraudLens)** ([Live](https://fraudlens.vercel.app)) | Real-time **fraud-detection analytics dashboard** with 30-day trends, RBAC, and a Gemini-AI analyst assistant. | `Next.js` `Zustand` `MongoDB` `Gemini AI` |
 | 🏥 **[Medisure](https://github.com/AbhishekNaik1112/Medisure)** ([Live](https://claims-management-system-client.vercel.app)) | Full-stack **insurance claims platform** with JWT auth and role-based access for patients and insurers. | `React` `NestJS` `MongoDB` `JWT` |
-| 🎙️ **[VozEngine](https://github.com/AbhishekNaik1112/VozEngine)** | **Voice-to-code tool** transforming spoken ideas into working code for accessibility-first programming. | `TypeScript` `React` `Web Speech API` |
-| 📚 **[GradeFlow](https://github.com/AbhishekNaik1112/GradeFlow)** | AI-powered **study tracker** with Xenova Transformers and smart deadline notifications. AI Hackathon finalist. | `Next.js` `Node.js` `MongoDB` |
 
 </div>
 
